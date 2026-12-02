@@ -1,0 +1,81 @@
+import { _ as _export_sfc, o as openBlock, c as createElementBlock, ak as createStaticVNode } from "./chunks/framework.D0WkYDHM.js";
+const _imports_0 = "/projects/GoGoPi/en/latest/assets/image2.Cp2SYGfJ.webp";
+const _imports_1 = "/projects/GoGoPi/en/latest/assets/image3.DXIasAI1.webp";
+const _imports_2 = "/projects/GoGoPi/en/latest/assets/image1.D9q177m6.webp";
+const _imports_3 = "/projects/GoGoPi/en/latest/assets/image2.3WKbcO1h.webp";
+const _imports_4 = "/projects/GoGoPi/en/latest/assets/image3.CGKwlzmM.webp";
+const _imports_5 = "/projects/GoGoPi/en/latest/assets/image4.BwQ2R79N.webp";
+const _imports_6 = "/projects/GoGoPi/en/latest/assets/image5.CS1xQ41F.webp";
+const _imports_7 = "/projects/GoGoPi/en/latest/assets/image6.DFstaRfk.webp";
+const _imports_8 = "/projects/GoGoPi/en/latest/assets/image7.1GGERA4K.webp";
+const _imports_9 = "/projects/GoGoPi/en/latest/assets/image8.Cp68u1gO.webp";
+const _imports_10 = "/projects/GoGoPi/en/latest/assets/image9.BtKoaEfK.webp";
+const _imports_11 = "/projects/GoGoPi/en/latest/assets/image10.CN5a7uXi.webp";
+const _imports_12 = "/projects/GoGoPi/en/latest/assets/image11.BR2NHHeR.webp";
+const _imports_13 = "/projects/GoGoPi/en/latest/assets/image12.B0lFNemX.webp";
+const _imports_14 = "/projects/GoGoPi/en/latest/assets/image13.Dlwa-PI4.webp";
+const _imports_15 = "/projects/GoGoPi/en/latest/assets/image14.Coy03TmB.webp";
+const _imports_16 = "/projects/GoGoPi/en/latest/assets/image15.BaiOkYrq.webp";
+const _imports_17 = "/projects/GoGoPi/en/latest/assets/image16.C9tCdZWR.webp";
+const _imports_18 = "/projects/GoGoPi/en/latest/assets/image17.Cu8oknx5.webp";
+const _imports_19 = "/projects/GoGoPi/en/latest/assets/image18.DA-o9248.webp";
+const _imports_20 = "/projects/GoGoPi/en/latest/assets/image19.BtMrRBda.webp";
+const _imports_21 = "/projects/GoGoPi/en/latest/assets/image20.BPic79Pw.webp";
+const _imports_22 = "/projects/GoGoPi/en/latest/assets/image21.2OGdyQJ_.webp";
+const _imports_23 = "/projects/GoGoPi/en/latest/assets/image22.BUOmKG_O.webp";
+const _imports_24 = "/projects/GoGoPi/en/latest/assets/image23.Co9yJrxT.webp";
+const _imports_25 = "/projects/GoGoPi/en/latest/assets/image24.DgZ6P7Pq.webp";
+const _imports_26 = "/projects/GoGoPi/en/latest/assets/image25.D81Iv31I.webp";
+const _imports_27 = "/projects/GoGoPi/en/latest/assets/image26.CFR594yM.webp";
+const _imports_28 = "/projects/GoGoPi/en/latest/assets/image27.BQ3QgA4H.webp";
+const _imports_29 = "/projects/GoGoPi/en/latest/assets/image28.WJmuKIgw.webp";
+const _imports_30 = "/projects/GoGoPi/en/latest/assets/image29.ClJuBW0D.webp";
+const _imports_31 = "/projects/GoGoPi/en/latest/assets/image30.B7qaG9Hp.webp";
+const _imports_32 = "/projects/GoGoPi/en/latest/assets/image31.B9XvBvU8.webp";
+const _imports_33 = "/projects/GoGoPi/en/latest/assets/image32.hbKtapbh.webp";
+const _imports_34 = "/projects/GoGoPi/en/latest/assets/image33.DxaHlpYc.webp";
+const _imports_35 = "/projects/GoGoPi/en/latest/assets/image34.CvvTeNyO.webp";
+const _imports_36 = "/projects/GoGoPi/en/latest/assets/image35.Jtka75PN.webp";
+const _imports_37 = "/projects/GoGoPi/en/latest/assets/image36.CMY_mbVR.webp";
+const _imports_38 = "/projects/GoGoPi/en/latest/assets/image37.DFYwEyDy.webp";
+const _imports_39 = "/projects/GoGoPi/en/latest/assets/image38.CQh4UWNt.webp";
+const _imports_40 = "/projects/GoGoPi/en/latest/assets/image39.4zC67f1e.webp";
+const _imports_41 = "/projects/GoGoPi/en/latest/assets/image40.Cr6BBuJu.webp";
+const _imports_42 = "/projects/GoGoPi/en/latest/assets/image41.D4JprC7r.webp";
+const _imports_43 = "/projects/GoGoPi/en/latest/assets/image42.CrPqDUZZ.webp";
+const _imports_44 = "/projects/GoGoPi/en/latest/assets/image43.DctQHlrA.webp";
+const _imports_45 = "/projects/GoGoPi/en/latest/assets/image44.Ci2YwOKg.webp";
+const _imports_46 = "/projects/GoGoPi/en/latest/assets/image45.Cu2quDo_.webp";
+const _imports_47 = "/projects/GoGoPi/en/latest/assets/image46.Dxk_EMu5.webp";
+const _imports_48 = "/projects/GoGoPi/en/latest/assets/image47.D236PhXZ.webp";
+const _imports_49 = "/projects/GoGoPi/en/latest/assets/image48.BKDWVCZk.webp";
+const _imports_50 = "/projects/GoGoPi/en/latest/assets/image49.YP5Qxx6K.webp";
+const _imports_51 = "/projects/GoGoPi/en/latest/assets/image50.saJE5rJe.webp";
+const _imports_52 = "/projects/GoGoPi/en/latest/assets/image51.BQfE1wIf.webp";
+const _imports_53 = "/projects/GoGoPi/en/latest/assets/image2.CBlbAP4W.webp";
+const _imports_54 = "/projects/GoGoPi/en/latest/assets/image3.D6EBfb1U.webp";
+const _imports_55 = "/projects/GoGoPi/en/latest/assets/image4.BgjRXAw6.webp";
+const _imports_56 = "/projects/GoGoPi/en/latest/assets/image5.BFVlAO-A.webp";
+const _imports_57 = "/projects/GoGoPi/en/latest/assets/image6.CK6L68Cd.webp";
+const _imports_58 = "/projects/GoGoPi/en/latest/assets/image52.Dy2KTMvu.webp";
+const _imports_59 = "/projects/GoGoPi/en/latest/assets/image53.ieyyNCOC.webp";
+const _imports_60 = "/projects/GoGoPi/en/latest/assets/image9.VBEe6MBD.webp";
+const _imports_61 = "/projects/GoGoPi/en/latest/assets/image10.Fpze6se3.webp";
+const _imports_62 = "/projects/GoGoPi/en/latest/assets/image11.CfnaVpaS.webp";
+const _imports_63 = "/projects/GoGoPi/en/latest/assets/image2.C4mebX6T.webp";
+const _imports_64 = "/projects/GoGoPi/en/latest/assets/image3.BC1wtIdB.webp";
+const _imports_65 = "/projects/GoGoPi/en/latest/assets/image4.B-ZVzipc.webp";
+const _imports_66 = "/projects/GoGoPi/en/latest/assets/image5.5g2--PMd.webp";
+const _imports_67 = "/projects/GoGoPi/en/latest/assets/image6.DeKKVgA9.webp";
+const __pageData = JSON.parse('{"title":"1. Getting Ready","description":"","frontmatter":{},"headers":[],"relativePath":"docs/1.Getting Ready.md","filePath":"docs/1.Getting Ready.md"}');
+const _sfc_main = { name: "docs/1.Getting Ready.md" };
+function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
+  return openBlock(), createElementBlock("div", null, [..._cache[0] || (_cache[0] = [
+    createStaticVNode("", 117)
+  ])]);
+}
+const _1_Getting_Ready = /* @__PURE__ */ _export_sfc(_sfc_main, [["render", _sfc_render]]);
+export {
+  __pageData,
+  _1_Getting_Ready as default
+};
